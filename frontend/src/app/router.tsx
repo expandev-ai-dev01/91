@@ -8,6 +8,8 @@ import { DashboardLayout } from '@/pages/layouts/DashboardLayout';
 const HomePage = lazy(() => import('@/pages/Home'));
 const LoginPage = lazy(() => import('@/pages/Login'));
 const DashboardPage = lazy(() => import('@/pages/Dashboard'));
+const AppointmentsPage = lazy(() => import('@/pages/Appointments'));
+const AppointmentNewPage = lazy(() => import('@/pages/AppointmentNew'));
 const NotFoundPage = lazy(() => import('@/pages/NotFound'));
 
 /**
@@ -61,6 +63,27 @@ export const router = createBrowserRouter([
                 <DashboardPage />
               </Suspense>
             ),
+          },
+          {
+            path: 'appointments',
+            children: [
+              {
+                index: true,
+                element: (
+                  <Suspense fallback={<LoadingSpinner />}>
+                    <AppointmentsPage />
+                  </Suspense>
+                ),
+              },
+              {
+                path: 'new',
+                element: (
+                  <Suspense fallback={<LoadingSpinner />}>
+                    <AppointmentNewPage />
+                  </Suspense>
+                ),
+              },
+            ],
           },
         ],
       },

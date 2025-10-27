@@ -33,6 +33,12 @@ export const DashboardLayout = () => {
                 >
                   Dashboard
                 </Link>
+                <Link
+                  to="/dashboard/appointments"
+                  className="text-gray-600 hover:text-gray-900 transition-colors"
+                >
+                  Agendamentos
+                </Link>
               </nav>
             </div>
             <div className="flex items-center gap-4">
