@@ -1,0 +1,18 @@
+export {
+  zString,
+  zName,
+  zEmail,
+  zPhone,
+  zCPF,
+  zDate,
+  zDateString,
+  zTime,
+  zBit,
+  zFK,
+  zNullableString,
+  zNullableDescription,
+  zNullableFK,
+  zNullableDate,
+  zNullableEmail,
+  zNullablePhone,
+} from './zodValidation';
